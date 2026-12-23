@@ -30,7 +30,7 @@
     "entities": "8.1.0",
     "jsdom": "29.1.1",
     "marked": "18.1.0",
-    "sanitize-html": "2.18.0",
+    "sanitize-html": "2.18.2",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
     "vite": "8.3.3",
